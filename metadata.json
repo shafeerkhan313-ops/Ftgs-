@@ -1,0 +1,7 @@
+{
+  "name": "FTGS - Car Karaoke",
+  "description": "Connect your car Bluetooth and sing along to your favorite karaoke tracks with FTGS.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
+
